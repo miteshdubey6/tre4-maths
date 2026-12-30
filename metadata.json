@@ -1,0 +1,6 @@
+{
+  "name": "GanitTRE — BPSC TRE 4.0 Maths Analyzer",
+  "description": "Complete 7-phase forensic PYQ analysis, priority study tracker, and CBT mock test platform for BPSC TRE 4.0 (Advt. 15/2026) Class 9–10 Mathematics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
