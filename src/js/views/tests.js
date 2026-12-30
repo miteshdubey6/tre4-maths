@@ -1,4 +1,4 @@
-import { esc } from '../dom.js';
+import { assetUrl, esc } from '../dom.js';
 import { icon } from '../icons.js';
 import { ALL_TESTS_META } from '../data/tests.js';
 import { formatTimeMMSS } from '../utils/scoring.js';
@@ -126,7 +126,7 @@ export function renderTestsView({ attempts, pyqScoringMode }) {
             <h2 class="section-title">PDF Mock Tests 1–5 (600 Qs · EN + हिन्दी)</h2>
             <p class="section-subtitle">40 GS + 80 Maths per test · Complete Hindi questions, options, and solutions · 16 PDF key discrepancies flagged</p>
           </div>
-          <a class="btn btn-secondary btn-sm" href="/assets/aistudio/TRE4_Maths_5_mock_tests_f0828328.pdf" target="_blank" rel="noopener noreferrer">
+          <a class="btn btn-secondary btn-sm" href="${assetUrl('/assets/aistudio/TRE4_Maths_5_mock_tests_f0828328.pdf')}" target="_blank" rel="noopener noreferrer">
             ${icon('externalLink', 'icon icon-sm')} Open Mocks 1–5 PDF
           </a>
         </div>
@@ -139,7 +139,7 @@ export function renderTestsView({ attempts, pyqScoringMode }) {
             <h2 class="section-title">PDF Mock Tests 6–10 (600 Qs · EN + हिन्दी)</h2>
             <p class="section-subtitle">40 GS + 80 Maths per test · Full bilingual booklet with instant EN/HI toggle and Option E safe-skip</p>
           </div>
-          <a class="btn btn-secondary btn-sm" href="/assets/aistudio/TRE4_Maths_mock_tests_6-10_2a36d3e5.pdf" target="_blank" rel="noopener noreferrer">
+          <a class="btn btn-secondary btn-sm" href="${assetUrl('/assets/aistudio/TRE4_Maths_mock_tests_6-10_2a36d3e5.pdf')}" target="_blank" rel="noopener noreferrer">
             ${icon('externalLink', 'icon icon-sm')} Open Mocks 6–10 PDF
           </a>
         </div>
@@ -152,7 +152,7 @@ export function renderTestsView({ attempts, pyqScoringMode }) {
             <h2 class="section-title">Probable-Questions Mock Tests 11–15 (600 Qs · EN + हिन्दी)</h2>
             <p class="section-subtitle">40 GS + 80 Maths per test · Built from past-paper patterns with <strong>★ Probable</strong> and <strong>↻ Repeated GS</strong> markers</p>
           </div>
-          <a class="btn btn-secondary btn-sm" href="/assets/aistudio/TRE4_probable_questions_mocks_11-15_f591c653.pdf" target="_blank" rel="noopener noreferrer">
+          <a class="btn btn-secondary btn-sm" href="${assetUrl('/assets/aistudio/TRE4_probable_questions_mocks_11-15_f591c653.pdf')}" target="_blank" rel="noopener noreferrer">
             ${icon('externalLink', 'icon icon-sm')} Open Mocks 11–15 PDF
           </a>
         </div>
